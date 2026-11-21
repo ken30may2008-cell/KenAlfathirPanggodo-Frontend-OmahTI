@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OmahFE - We Slice FrontEnd for Everyone</title>
+
+    <!-- Import Google Fonts: Inter & Mystery Quest -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Mystery+Quest&display=swap"
+      rel="stylesheet"
+    />
+    <!-- TODO: Tempel link import Font 3 (Scotch Text Compressed) dari PDF di sini -->
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="navbar__container" aria-label="Navigasi Utama">
+        <a href="#" class="navbar__brand">OmahFE</a>
+
+        <ul class="navbar__menu">
+          <li><a href="#about" class="navbar__link">About</a></li>
+          <li><a href="#features" class="navbar__link">Features</a></li>
+          <li><a href="#portofolio" class="navbar__link">Portofolio</a></li>
+          <li><a href="#contact" class="navbar__link">Contact</a></li>
+        </ul>
+
+        <div class="navbar__actions">
+          <a href="#signin" class="btn btn--signin">Sign In</a>
+          <a href="#signup" class="btn btn--signup">Sign Up</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="hero__container">
+    <div class="hero__content">
+      <h1 class="hero__title">
+        Omah<span class="hero__title-accent">FE</span>
+      </h1>
+      <p class="hero__subtitle">
+        We Slice <span class="hero__highlight">FrontEnd</span> for
+        <span class="hero__highlight">Everyone</span>
+      </p>
+      <p class="hero__description">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque
+        efficitur quam orci. Donec cursus nibh vitae diam gravida mattis. Sed
+        dignissim magna tortor, vitae varius libero consectetur viverra. Fusce
+        posuere efficitur blandit. Interdum et malesuada fames ac ante ipsum
+        primis in faucibus.
+      </p>
+    </div>
+
+    <div class="hero__visual">
+      <img
+        src="assets/FE-ilustration.svg"
+        alt="Ilustrasi Logo FE"
+        class="hero__image"
+      />
+    </div>
+  </div>
+</section>
+
+<!-- Tentang Kami Section -->
+<section class="about" id="about">
+  <div class="about__container">
+    <div class="about__socials" aria-label="Media Sosial OmahFE">
+      <a href="#" class="about__social-link" aria-label="Facebook">
+        <img src="assets/logoFB.svg" alt="Facebook" />
+      </a>
+      <a href="#" class="about__social-link" aria-label="Instagram">
+        <img src="assets/logoinsta.svg" alt="Instagram" />
+      </a>
+      <a href="#" class="about__social-link" aria-label="X">
+        <img src="assets/logoX.svg" alt="X" />
+      </a>
+      <a href="#" class="about__social-link" aria-label="LinkedIn">
+        <img src="assets/logoLINKIN.svg" alt="LinkedIn" />
+      </a>
+    </div>
+
+    <h2 class="about__title">Tentang Kami</h2>
+
+    <p class="about__description">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque
+      efficitur quam orci. Donec cursus nibh vitae diam gravida mattis. Sed
+      dignissim magna tortor, vitae varius libero consectetur viverra. Fusce
+      posuere efficitur blandit. Interdum et malesuada fames ac ante ipsum
+      primis in faucibus. Donec bibendum efficitur ante, ac lacinia lectus
+      egestas et. Donec aliquet ac lorem ac semper. Duis ultrices nibh ipsum,
+      quis dapibus turpis pellentesque sed. Suspendisse iaculis diam vel turpis
+      volutpat, vel suscipit risus consectetur. Nam convallis lacinia feugiat.
+      Pellentesque auctor eleifend orci sed molestie. Vestibulum fermentum erat
+      nunc, non finibus orci commodo non. Praesent iaculis gravida elit eget
+      laoreet. Nullam vel pulvinar dui.
+    </p>
+
+    <div class="about__stats">
+      <div class="about__stat-item">
+        <span class="about__stat-number">2015</span>
+        <span class="about__stat-label">Berdiri Sejak</span>
+      </div>
+      <div class="about__stat-item">
+        <span class="about__stat-number">225</span>
+        <span class="about__stat-label">Total Project</span>
+      </div>
+    </div>
+
+    <a href="#portofolio" class="btn btn--about">
+      Selengkapnya <span aria-hidden="true">&rarr;</span>
+    </a>
+  </div>
+</section>
+    </main>
+
+    <!-- Portofolio Section -->
+<section class="portfolio" id="portofolio">
+  <div class="portfolio__container">
+    <h2 class="portfolio__title">
+      See Our Latest <span class="portfolio__title-accent">Portofolio</span>
+    </h2>
+
+    <div class="portfolio__grid" id="portfolioGrid">
+      <!-- Baris 1: 4 Kartu Utama -->
+    <div class="portfolio__grid portfolio__grid--main">
+      <article class="portfolio__card">
+        <img src="assets/images/portfolio.png" alt="Portofolio 1" class="portfolio__img" />
+        <div class="portfolio__overlay">
+          <h3 class="portfolio__card-title">Lorem Ipsum</h3>
+        </div>
+      </article>
+
+      <article class="portfolio__card">
+        <img src="assets/images/portfolio.png" alt="Portofolio 2" class="portfolio__img" />
+        <div class="portfolio__overlay">
+          <h3 class="portfolio__card-title">Lorem Ipsum</h3>
+        </div>
+      </article>
+
+      <article class="portfolio__card">
+        <img src="assets/images/portfolio.png" alt="Portofolio 3" class="portfolio__img" />
+        <div class="portfolio__overlay">
+          <h3 class="portfolio__card-title">Lorem Ipsum</h3>
+        </div>
+      </article>
+
+      <article class="portfolio__card">
+        <img src="assets/images/portfolio.png" alt="Portofolio 4" class="portfolio__img" />
+        <div class="portfolio__overlay">
+          <h3 class="portfolio__card-title">Lorem Ipsum</h3>
+        </div>
+      </article>
+    </div>
+
+    <!-- Baris 2: 3 Kartu Tambahan (lebar penuh, muncul saat Show More diklik) -->
+    <div class="portfolio__extra-wrapper" id="portfolioExtra">
+      <div class="portfolio__extra-inner">
+        <div class="portfolio__grid portfolio__grid--extra">
+          <article class="portfolio__card">
+            <img src="assets/images/portfolio.png" alt="Portofolio 5" class="portfolio__img" />
+            <div class="portfolio__overlay">
+              <h3 class="portfolio__card-title">Lorem Ipsum</h3>
+            </div>
+          </article>
+
+          <article class="portfolio__card">
+            <img src="assets/images/portfolio.png" alt="Portofolio 6" class="portfolio__img" />
+            <div class="portfolio__overlay">
+              <h3 class="portfolio__card-title">Lorem Ipsum</h3>
+            </div>
+          </article>
+
+          <article class="portfolio__card">
+            <img src="assets/images/portfolio.png" alt="Portofolio 7" class="portfolio__img" />
+            <div class="portfolio__overlay">
+              <h3 class="portfolio__card-title">Lorem Ipsum</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio__action">
+      <button type="button" class="btn btn--portfolio" id="portfolioToggleBtn">
+        Show More <span aria-hidden="true">&darr;</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials" id="testimonials">
+  <div class="testimonials__container">
+    <h2 class="testimonials__title">
+      What They Say about
+      <span class="testimonials__brand"
+        >Omah<span class="testimonials__brand-accent">FE</span></span
+      >?
+    </h2>
+
+    <div class="testimonials__slider">
+      <button
+        type="button"
+        class="testimonials__nav testimonials__nav--prev"
+        id="testimonialPrev"
+        aria-label="Testimoni sebelumnya"
+      >
+        &#10094;
+      </button>
+
+      <div class="testimonials__viewport">
+        <div class="testimonials__track" id="testimonialTrack">
+          <!-- Card 1 -->
+          <article class="testimonial-card testimonial-card--pink">
+            <div class="testimonial-card__photo"></div>
+            <div class="testimonial-card__body">
+              <h3 class="testimonial-card__name">Janu Pasha Shandy</h3>
+              <p class="testimonial-card__role">Staff of OmahFE</p>
+              <p class="testimonial-card__quote">
+                Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+                ipsum dolor sit amet, consectetur adipiscing elitLorem ipsum
+                dolor sit amet, consectetur adipiscing elit
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="testimonial-card testimonial-card--blue">
+            <div class="testimonial-card__photo"></div>
+            <div class="testimonial-card__body">
+              <h3 class="testimonial-card__name">Janu Pasha Shandy</h3>
+              <p class="testimonial-card__role">Staff of OmahFE</p>
+              <p class="testimonial-card__quote">
+                Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+                ipsum dolor sit amet, consectetur adipiscing elitLorem ipsum
+                dolor sit amet, consectetur adipiscing elit
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="testimonial-card testimonial-card--pink">
+            <div class="testimonial-card__photo"></div>
+            <div class="testimonial-card__body">
+              <h3 class="testimonial-card__name">Janu Pasha Shandy</h3>
+              <p class="testimonial-card__role">Staff of OmahFE</p>
+              <p class="testimonial-card__quote">
+                Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+                ipsum dolor sit amet, consectetur adipiscing elitLorem ipsum
+                dolor sit amet, consectetur adipiscing elit
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="testimonial-card testimonial-card--blue">
+            <div class="testimonial-card__photo"></div>
+            <div class="testimonial-card__body">
+              <h3 class="testimonial-card__name">Janu Pasha Shandy</h3>
+              <p class="testimonial-card__role">Staff of OmahFE</p>
+              <p class="testimonial-card__quote">
+                Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+                ipsum dolor sit amet, consectetur adipiscing elitLorem ipsum
+                dolor sit amet, consectetur adipiscing elit
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 5 (tambahan agar tombol panah slider bisa digeser) -->
+          <article class="testimonial-card testimonial-card--pink">
+            <div class="testimonial-card__photo"></div>
+            <div class="testimonial-card__body">
+              <h3 class="testimonial-card__name">Janu Pasha Shandy</h3>
+              <p class="testimonial-card__role">Staff of OmahFE</p>
+              <p class="testimonial-card__quote">
+                Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+                ipsum dolor sit amet, consectetur adipiscing elitLorem ipsum
+                dolor sit amet, consectetur adipiscing elit
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 6 (tambahan agar tombol panah slider bisa digeser) -->
+          <article class="testimonial-card testimonial-card--blue">
+            <div class="testimonial-card__photo"></div>
+            <div class="testimonial-card__body">
+              <h3 class="testimonial-card__name">Janu Pasha Shandy</h3>
+              <p class="testimonial-card__role">Staff of OmahFE</p>
+              <p class="testimonial-card__quote">
+                Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+                ipsum dolor sit amet, consectetur adipiscing elitLorem ipsum
+                dolor sit amet, consectetur adipiscing elit
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        class="testimonials__nav testimonials__nav--next"
+        id="testimonialNext"
+        aria-label="Testimoni selanjutnya"
+      >
+        &#10095;
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq" id="faq">
+  <div class="faq__container">
+    <h2 class="faq__title">FAQ</h2>
+
+    <div class="faq__list">
+      <div class="faq__item">
+        <button type="button" class="faq__question" aria-expanded="false">
+          <span
+            >Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+            ipsum dolor sit amet</span
+          >
+          <span class="faq__icon" aria-hidden="true">&#10095;</span>
+        </button>
+        <div class="faq__answer">
+          <p>
+            Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem ipsum
+            dolor sit amet, consectetur adipiscing elitLorem ipsum dolor sit
+            amet, consectetur adipiscing elit. Lorem ipsum dolor sit ameT,
+            consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur
+            adipiscing elitLorem ipsum dolor sit amet, consectetur adipiscing
+            elitLorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+            ipsum dolor sit amet, consectetur adipiscing elitLorem ipsum dolor
+            sit amet, consectetur adipiscing elit
+          </p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button type="button" class="faq__question" aria-expanded="false">
+          <span
+            >Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+            ipsum dolor sit amet</span
+          >
+          <span class="faq__icon" aria-hidden="true">&#10095;</span>
+        </button>
+        <div class="faq__answer">
+          <p>
+            Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem ipsum
+            dolor sit amet, consectetur adipiscing elitLorem ipsum dolor sit
+            amet, consectetur adipiscing elit. Lorem ipsum dolor sit ameT,
+            consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur
+            adipiscing elitLorem ipsum dolor sit amet, consectetur adipiscing
+            elitLorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+            ipsum dolor sit amet, consectetur adipiscing elitLorem ipsum dolor
+            sit amet, consectetur adipiscing elit
+          </p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button type="button" class="faq__question" aria-expanded="false">
+          <span
+            >Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+            ipsum dolor sit amet</span
+          >
+          <span class="faq__icon" aria-hidden="true">&#10095;</span>
+        </button>
+        <div class="faq__answer">
+          <p>
+            Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem ipsum
+            dolor sit amet, consectetur adipiscing elitLorem ipsum dolor sit
+            amet, consectetur adipiscing elit. Lorem ipsum dolor sit ameT,
+            consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur
+            adipiscing elitLorem ipsum dolor sit amet, consectetur adipiscing
+            elitLorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+            ipsum dolor sit amet, consectetur adipiscing elitLorem ipsum dolor
+            sit amet, consectetur adipiscing elit
+          </p>
+        </div>
+      </div>
+
+      <!-- Item ke-4 terbuka default seperti di Figma -->
+      <div class="faq__item is-open">
+        <button type="button" class="faq__question" aria-expanded="true">
+          <span
+            >Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+            ipsum dolor sit amet</span
+          >
+          <span class="faq__icon" aria-hidden="true">&#10095;</span>
+        </button>
+        <div class="faq__answer">
+          <p>
+            Lorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem ipsum
+            dolor sit amet, consectetur adipiscing elitLorem ipsum dolor sit
+            amet, consectetur adipiscing elit. Lorem ipsum dolor sit ameT,
+            consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur
+            adipiscing elitLorem ipsum dolor sit amet, consectetur adipiscing
+            elitLorem ipsum dolor sit ameT, consectetur adipiscing elit. Lorem
+            ipsum dolor sit amet, consectetur adipiscing elitLorem ipsum dolor
+            sit amet, consectetur adipiscing elit
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Contact Us Section (masukkan di dalam <main>, di bawah FAQ) -->
+<section class="contact" id="contact">
+  <div class="contact__container">
+    <div class="contact__intro">
+      <h2 class="contact__headline">
+        Punya ide?<br />
+        Yuk, kita wujudkan.
+      </h2>
+      <p class="contact__subtext">
+        Ceritakan rencana dan kebutuhanmu.<br />
+        Mari mulai percakapan yang baik.
+      </p>
+    </div>
+
+    <div class="contact__form-wrapper">
+      <h2 class="contact__title">Contact Us!</h2>
+
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="contact__row">
+          <div class="contact__field">
+            <label for="firstName" class="contact__label">First Name</label>
+            <input
+              type="text"
+              id="firstName"
+              name="firstName"
+              class="contact__input"
+              placeholder="Enter first name"
+              required
+            />
+          </div>
+
+          <div class="contact__field">
+            <label for="lastName" class="contact__label">Last Name</label>
+            <input
+              type="text"
+              id="lastName"
+              name="lastName"
+              class="contact__input"
+              placeholder="Enter last name"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="contact__field">
+          <label for="email" class="contact__label">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="contact__input"
+            placeholder="enter@gmail.com"
+            required
+          />
+        </div>
+
+        <div class="contact__field">
+          <label for="message" class="contact__label">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            class="contact__textarea"
+            rows="6"
+            placeholder="Message"
+            required
+          ></textarea>
+        </div>
+
+        <div class="contact__footer">
+          <p class="contact__feedback" id="formFeedback" aria-live="polite"></p>
+          <button type="submit" class="btn btn--send">
+            Send
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+<!-- Footer Section (di luar </main>, sebelum <script>) -->
+<footer class="footer">
+  <div class="footer__container">
+    <div class="footer__top">
+      <div class="footer__brand-col">
+        <img
+          src="assets/images/logo-omahfe.png"
+          alt="Logo OmahFE"
+          class="footer__logo"
+        />
+        <address class="footer__address">
+          Gedung Fakultas MIPA UGM Sekip Utara,<br />
+          Bulaksumur, Sinduadi, Mlati, Sleman, DI Yogyakarta
+        </address>
+      </div>
+
+      <div class="footer__links-group">
+        <div class="footer__col">
+          <h3 class="footer__heading">Page</h3>
+          <ul class="footer__list">
+            <li><a href="#about" class="footer__link">About Us</a></li>
+            <li><a href="#features" class="footer__link">Our Services</a></li>
+            <li><a href="#portofolio" class="footer__link">Portfolio</a></li>
+            <li>
+              <a href="#testimonials" class="footer__link">Testimonials</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Support</h3>
+          <ul class="footer__list">
+            <li><a href="#contact" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__social-block">
+      <h3 class="footer__heading">Connect with Us</h3>
+      <div class="footer__socials">
+        <a href="#" class="footer__social-link" aria-label="Instagram">
+          <img src="assets/icons/instagram.svg" alt="Instagram" />
+        </a>
+        <a href="#" class="footer__social-link" aria-label="Facebook">
+          <img src="assets/icons/facebook.svg" alt="Facebook" />
+        </a>
+        <a href="#" class="footer__social-link" aria-label="X">
+          <img src="assets/icons/x.svg" alt="X" />
+        </a>
+        <a href="#" class="footer__social-link" aria-label="LinkedIn">
+          <img src="assets/icons/linkedin.svg" alt="LinkedIn" />
+        </a>
+      </div>
+    </div>
+
+    <hr class="footer__divider" />
+
+    <p class="footer__copyright">&copy; OmahFE 2026</p>
+  </div>
+</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
