@@ -8,7 +8,7 @@
 }
 
 :root {
-  /* Palet Warna (sesuaikan hex persisnya dari Figma jika perlu) */
+  /* Palet Warna  */
   --color-nav-bg: #84afcf;
   --color-maroon: #631510;
   --color-btn-signin-bg: #d6cdc2;
@@ -86,7 +86,6 @@ body {
 }
 
 /* Buttons */
-/* Buttons */
 .btn {
   display: inline-block;
   padding: 8px 18px;
@@ -129,7 +128,6 @@ body {
   filter: none;
 }
 
-/* ================= HERO SECTION ================= */
 /* ================= HERO SECTION ================= */
 .hero {
   background-color: #f5f4f0;
@@ -344,7 +342,7 @@ body {
 
 .portfolio__extra-inner {
   overflow: hidden;
-  padding-top: 4px; /* ruang agar hover shadow tidak terpotong */
+  padding-top: 4px; /* ruang biar hover shadow tidak terpotong */
 }
 
 .portfolio__card {
@@ -529,7 +527,7 @@ body {
   filter: grayscale(0%) sepia(0%) contrast(1);
 }
 
-/* Zoom khusus untuk foto full-body agar jadi close-up sejajar yang lain */
+/* Zoom khusus untuk foto full-body biar jadi close-up sejajar yang lain */
 .testimonial-card__photo img.photo--zoom-head {
   object-position: center 8%;
   transform: scale(1.85);
