@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Scotch Text Compressed";
+  src: url("assets/fonts/ScotchTextCompressed-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* Reset & Base Styles */
 *,
 *::before,
@@ -8,6 +16,7 @@
 }
 
 :root {
+  --font-serif: "Scotch Text Compressed", Georgia, serif;
   /* Palet Warna  */
   --color-nav-bg: #84afcf;
   --color-maroon: #631510;
